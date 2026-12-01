@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">A13_241A010638</string>
+    <string name="title">Quản lý sinh viên</string>
+    <string name="search_hint">Tìm theo tên, mã, lớp hoặc email</string>
+    <string name="hint_ma_sv">Mã sinh viên *</string>
+    <string name="hint_ho_ten">Họ và tên *</string>
+    <string name="hint_lop">Lớp</string>
+    <string name="hint_diem">Điểm (0–10)</string>
+    <string name="hint_email">Email</string>
+    <string name="them">Thêm sinh viên</string>
+    <string name="cap_nhat">Cập nhật</string>
+    <string name="huy">Hủy</string>
+    <string name="thong_ke">Tổng: %1$d sinh viên · Điểm TB: %2$.2f</string>
+    <string name="chua_co_du_lieu">Chưa có sinh viên nào.</string>
+    <string name="khong_tim_thay">Không tìm thấy sinh viên phù hợp.</string>
+    <string name="da_luu">Đã lưu thông tin sinh viên</string>
+    <string name="da_xoa">Đã xóa %1$s</string>
+    <string name="hoan_tac">Hoàn tác</string>
+    <string name="xoa">Xóa</string>
+    <string name="xoa_het">Xóa toàn bộ</string>
+    <string name="hoi_xoa">Xóa sinh viên?</string>
+    <string name="hoi_xoa_noi_dung">Xóa %1$s khỏi cơ sở dữ liệu?</string>
+    <string name="hoi_xoa_het">Xóa toàn bộ danh sách?</string>
+    <string name="da_xoa_n">Đã xóa %1$d sinh viên</string>
+    <string name="loi_ma">Chưa nhập mã sinh viên</string>
+    <string name="loi_ten">Chưa nhập họ tên</string>
+    <string name="loi_diem">Điểm phải là số từ 0 đến 10</string>
+    <string name="loi_email">Email phải có ký tự @</string>
+    <string name="loi_trung_ma">Mã sinh viên này đã tồn tại</string>
+    <string name="loi_khong_con">Bản ghi không còn trong cơ sở dữ liệu</string>
+    <string name="sx_ten">Theo họ tên A–Z</string>
+    <string name="sx_diem">Theo điểm cao đến thấp</string>
+    <string name="sx_ma">Theo mã sinh viên</string>
+</resources>
